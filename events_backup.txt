@@ -1,0 +1,5 @@
+# Event Scheduler Data File
+# Format: name|dateTime|priority|important
+# Generated on: 2025-10-13 03:54
+
+cit day|2025-10-18 03:30|3|false
